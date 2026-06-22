@@ -1,0 +1,16 @@
+{
+  "name": "office2md",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "description": "Convert Office files (docx/xlsx/pptx) to Markdown — pure Node, no Python.",
+  "bin": {
+    "office2md": "office2md.js"
+  },
+  "dependencies": {
+    "mammoth": "^1.12.0",
+    "officeparser": "^7.2.1",
+    "turndown": "^7.2.4",
+    "xlsx": "^0.18.5"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(node --version)",
+      "PowerShell(npm --version)",
+      "PowerShell(Test-Path \".claude\\\\settings.json\"; Test-Path \".claude\\\\settings.local.json\"; Write-Output \"=== claude mcp command available? ===\"; \\(Get-Command claude -ErrorAction SilentlyContinue\\).Source)",
+      "PowerShell(npm view firecrawl-mcp version 2>$null)",
+      "PowerShell(npm view firecrawl-mcp dist-tags 2>$null)",
+      "WebSearch"
+    ]
+  }
+}

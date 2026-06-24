@@ -20,10 +20,10 @@
 
 **Phản hồi mong muốn**: Chuyển từ tự mãn ("cơ thể tôi vẫn ổn") → tò mò chủ động ("tôi cần biết chỉ số bên trong") → tìm hiểu AMH & đăng ký sàng lọc đơn giản.
 
-### Chân dung 1 — Minh Anh, 27 tuổi
-- **Tình trạng**: Độc thân, tập trung trải nghiệm cuộc sống thành thị.
+### Chân dung 1 — Minh Anh, 25 tuổi
+- **Tình trạng**: Độc thân, đang đi làm, chưa đặt kế hoạch sinh con; tập trung trải nghiệm cuộc sống thành thị.
 - **Thu nhập**: 22 triệu/tháng. **Nghề**: Chuyên viên Marketing, công ty quảng cáo Quận 3.
-- **Phong cách sống**: Tối giản, tông trung tính, Pilates 3 lần/tuần, ăn điều độ. Kênh chính: TikTok POV, IG Reels, Threads.
+- **Phong cách sống**: Tối giản, tông trung tính, Pilates 3 lần/tuần, ăn điều độ. Kênh chính: Facebook và TikTok (POV, IG Reels, Threads), thích check-in quán đẹp, đi sự kiện theo nhóm bạn.
 - **Insight (lời tự thuật)**: *"Tôi rất kỷ luật chăm sóc bản thân... có thói quen tốt đồng nghĩa cơ thể tôi vẫn rất khỏe mạnh từ bên trong. Thành thật mà nói, tôi chưa thấy bất kỳ dấu hiệu suy giảm nào."*
 - **Điểm đau**: nỗi sợ mang thai làm gián đoạn sự nghiệp; áp lực gia đình; sợ bị kỳ thị khi dùng dịch vụ.
 - **Trigger**: tín hiệu trực quan (ẩn dụ "đồng hồ cát", đồ họa so sánh dữ liệu cơ thể) + giải pháp tài chính vi mô (trả góp 0%).
@@ -46,9 +46,9 @@
 
 **Phản hồi mong muốn**: Xóa nỗi sợ kỳ thị → xem SEF như dấu hiệu bình thường của phụ nữ hiện đại thành công → đặt lịch tư vấn lâm sàng riêng tư, chất lượng cao.
 
-### Chân dung 2 — Anh Phương, 33 tuổi
-- **Tình trạng**: Độc thân. **Thu nhập**: 40 triệu/tháng. **Nghề**: Trưởng phòng Nhân sự, công ty công nghệ Quận 1.
-- **Phong cách sống**: Độc lập, gu thẩm mỹ cao (điện ảnh, cao cấp), tư duy lý trí, quản lý rủi ro tốt, nền tảng tài chính vững. Kênh chính: bài dài Facebook, LinkedIn, talkshow chuyên sâu, phim ngắn chân thực giàu cảm xúc.
+### Chân dung 2 — Ánh Phương, 30 tuổi
+- **Tình trạng**: Chuẩn bị kết hôn, đang trì hoãn sinh con vì sự nghiệp. **Thu nhập**: 40 triệu/tháng. **Nghề**: Trưởng phòng Nhân sự, công ty công nghệ Quận 1.
+- **Phong cách sống**: Độc lập, gu thẩm mỹ cao (điện ảnh, cao cấp), tư duy lý trí, quản lý rủi ro tốt, nền tảng tài chính vững; chủ động tìm hiểu thông tin y khoa, theo dõi sức khỏe, ưu tiên nguồn tin đáng tin và sự riêng tư. Kênh chính: bài dài Facebook, LinkedIn, talkshow chuyên sâu, phim ngắn chân thực giàu cảm xúc.
 - **Insight (lời tự thuật)**: *"Sau ngần ấy năm tôi đã nắm quyền kiểm soát sự nghiệp và tài chính... Và giờ tôi phải đối mặt với đồng hồ sinh học, nó không thể chờ tôi thêm nữa... tôi quyết tâm không vội vàng kết hôn chỉ vì tuổi tác."*
 - **Điểm đau**: "hình phạt làm mẹ"; áp lực gia đình; nỗi sợ & kỳ thị biến hành động chủ động thành "thảm kịch y tế".
 - **Trigger**: bình thường hóa trữ trứng như biểu tượng lối sống độc lập, thông minh (Premium Wellness); cam kết trải nghiệm riêng tư, tinh tế, tách khỏi không khí phòng khám vô sinh.

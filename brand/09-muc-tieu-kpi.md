@@ -9,8 +9,8 @@ Nâng cao nhận thức của phụ nữ 25–35 tuổi tại TP.HCM về việc
 - **150.000** lượt tiếp cận trên mạng xã hội.
 - **5.000** lượt tương tác (thích, bình luận, chia sẻ, lưu, phản ứng) toàn chiến dịch.
 - **1.000** người theo dõi kênh chính thức.
-- **500** lượt tham gia hoạt động tương tác trực tuyến (quiz, thử thách, minigame, khảo sát).
-- **300** người tham dự sự kiện offline (Triển lãm + Talkshow).
+- **250** lượt tham gia hoạt động tương tác trực tuyến (quiz, thử thách, minigame, khảo sát).
+- **250** người tham dự sự kiện offline (Triển lãm + Talkshow).
 
 ## KPI Nhận thức / Thái độ / Hành vi
 

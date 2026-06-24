@@ -1,6 +1,9 @@
 # Secrets — không commit key thật
 .env
 .env.local
+gcp-key.json
+*-key.json
+*service-account*.json
 
 # Dependencies
 node_modules/

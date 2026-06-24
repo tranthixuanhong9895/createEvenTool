@@ -87,7 +87,7 @@ _"Hiểu nơi giữ điều bạn chưa sẵn sàng để đánh mất."_
 - **Hành lang 10 tranh** (10 tập comic) — trailer làm quen thế giới
 - **Trạm 1 – Kho dự trữ** · **Trạm 2 – Phòng kiểm kê** · **Trạm 3 – Gửi tương lai**
 - **Talkshow "Giờ tan ca"** + Cổng ra đổi quà
-- **Thẻ Vận Hành** nối cả hành trình → "báo cáo cá nhân"
+- **Vé Tham Quan Nhà Máy** nối cả hành trình → "báo cáo cá nhân"
 
 > 🗣 Mỗi trạm là một bài học y khoa được chơi ra, không phải bị giảng.
 > 🎨 Sơ đồ luồng ngang có mũi tên + 5 icon trạm.

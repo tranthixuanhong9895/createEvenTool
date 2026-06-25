@@ -1,37 +1,30 @@
-# Tổng quan Brand — Chiến dịch "Nhà Máy Trữ Trứng"
+# 00 · Tổng quan Brand — "Nhà Máy Trữ Trứng"
 
-> File index của folder `brand/`. Mọi skill trong pipeline đọc folder này trước khi tạo output.
+> Index folder `brand/`. **Mọi skill đọc folder này trước khi tạo output.** Output luôn tiếng Việt, thị trường VN.
 
-## Brand là gì
+## Tóm tắt 1 dòng
+Chiến dịch **truyền thông giáo dục** (KHÔNG quảng cáo y tế, KHÔNG bán dịch vụ) nâng cao nhận thức sức khỏe sinh sản — AMH, suy giảm sinh sản theo tuổi, trữ đông trứng vì mục đích xã hội (SEF). Đối tượng: **phụ nữ 25–35 tuổi TP.HCM, chưa con**.
 
-"Nhà Máy Trữ Trứng" (tên tiếng Anh nội bộ: *The Storage Factory / Storage Plant*) là một **chiến dịch truyền thông xã hội** nâng cao nhận thức về sức khỏe sinh sản, dự trữ buồng trứng (AMH), suy giảm khả năng sinh sản theo tuổi và phương pháp **trữ đông trứng vì mục đích xã hội (Social Egg Freezing - SEF)**.
+## Cốt lõi
+| Yếu tố | Nội dung |
+|---|---|
+| **Big Idea** | Ẩn dụ hệ sinh sản nữ thành "nhà máy vận hành": trứng = tài nguyên hữu hạn không tái tạo, thời gian = dòng chảy không dừng, hormone = điều phối; quyết định hôm nay định hình sinh sản tương lai. |
+| **Tư tưởng** | Mỗi phụ nữ là người vận hành chính "nhà máy bên trong" của mình; không ai hiểu/chăm nó tốt hơn họ. |
+| **Slogan** | "Hệ thống bên trong, vận hành cho điều chưa sẵn sàng để đánh mất." |
+| **Hashtag** | `#NhaMayLuuTru` / `#NhaMayTruTrung` · `#LangNgheCoThe` · `#HieuMinhHonMoiNgay` |
+| **EN nội bộ** | The Storage Factory / Storage Plant |
 
-- **Đối tượng**: Phụ nữ 25–35 tuổi tại TP. Hồ Chí Minh, chưa có con.
-- **Bản chất**: Chiến dịch giáo dục/nâng cao nhận thức (KHÔNG phải quảng cáo y tế thương mại, KHÔNG bán dịch vụ).
-- **Big Idea**: Ẩn dụ hóa hệ sinh sản của phụ nữ thành một "nhà máy vận hành" — nơi tài nguyên (trứng) hữu hạn, thời gian là dòng chảy không dừng, hormone điều phối, và mọi quyết định hôm nay định hình khả năng sinh sản tương lai.
-
-## Tư tưởng cốt lõi
-
-> Mỗi người phụ nữ là người vận hành chính "nhà máy bên trong" của chính mình. Và không ai có thể hiểu và chăm sóc nó tốt hơn chính họ.
-
-## Khẩu hiệu (Slogan)
-
-> "Hệ thống bên trong, vận hành cho điều chưa sẵn sàng để đánh mất."
-
-## Hashtag chính thức
-
-`#NhaMayLuuTru` (hoặc `#NhaMayTruTrung`) · `#LangNgheCoThe` · `#HieuMinhHonMoiNgay`
-
-## Các file trong folder này
-
-- [00-tong-quan-brand.md](00-tong-quan-brand.md) — file này (index)
-- [01-brand-voice-tone.md](01-brand-voice-tone.md) — giọng văn, tông, từ ngữ nên/không nên dùng
-- [02-doi-tuong-persona.md](02-doi-tuong-persona.md) — 2 phân khúc + 2 chân dung khách hàng chi tiết
-- [03-thong-diep-positioning.md](03-thong-diep-positioning.md) — thông điệp chính, định vị, insight, big idea
-- [04-guardrail-y-khoa-phap-ly.md](04-guardrail-y-khoa-phap-ly.md) — giới hạn bắt buộc về y khoa & pháp lý (RẤT QUAN TRỌNG)
-- [05-kien-thuc-y-khoa-nen.md](05-kien-thuc-y-khoa-nen.md) — dữ kiện y khoa nền (AMH, suy giảm sinh sản, chi phí...)
-- [06-the-gioi-nhan-vat.md](06-the-gioi-nhan-vat.md) — vũ trụ kể chuyện & dàn nhân vật
-- [07-nhan-dien-thiet-ke.md](07-nhan-dien-thiet-ke.md) — màu sắc, font, logo
-- [08-kenh-va-dinh-dang.md](08-kenh-va-dinh-dang.md) — kênh truyền thông & định dạng nội dung ưu tiên
-- [09-muc-tieu-kpi.md](09-muc-tieu-kpi.md) — mục tiêu & KPI chiến dịch
-- [README.md](README.md) — hướng dẫn gốc (giữ nguyên)
+## Bản đồ folder (đọc file nào khi cần gì)
+| File | Dùng khi |
+|---|---|
+| [01](01-brand-voice-tone.md) Voice & Tone | Viết caption/bài/script — giọng, từ nên/cấm |
+| [02](02-doi-tuong-persona.md) Persona | Nhắm đối tượng, chọn insight/trigger |
+| [03](03-thong-diep-positioning.md) Thông điệp & Định vị | Chốt key message, big idea, định vị |
+| [04](04-guardrail-y-khoa-phap-ly.md) **Guardrail** ⚠️ | LUÔN — ràng buộc cứng y khoa & pháp lý |
+| [05](05-kien-thuc-y-khoa-nen.md) Y khoa nền | Fact-check, số liệu, chi phí |
+| [06](06-the-gioi-nhan-vat.md) Nhân vật | Comic/video/script — vũ trụ kể chuyện |
+| [07](07-nhan-dien-thiet-ke.md) Thiết kế | Màu, font, logo, hướng hình ảnh |
+| [08](08-kenh-va-dinh-dang.md) Kênh & Định dạng | Chọn nền tảng, format, phễu |
+| [09](09-muc-tieu-kpi.md) Mục tiêu & KPI | Đặt/đo KPI, ngân sách |
+| [12](12-ke-hoach-comic-series-phong-van-bac-si-.md) Kế hoạch Comic 10 tập | Sản xuất comic + video bác sĩ |
+| [13](13-guid-50.md) Mục lục guidebook gốc | Tra cấu trúc tài liệu master |

@@ -4,20 +4,21 @@
 
 **“Dưỡng Trứng, Trữ Xuân”**
 
-**Key Message:**
+**Thông điệp:**
 
-**Hiểu khả năng sinh sản của mình từ sớm, để bạn luôn là người chủ động lựa chọn cho tương lai.**
+**Hiểu hệ thống sinh sản để chủ động cho tương lai**
 
-Bám thẳng Key Message của chiến dịch: _"Hiểu những gì đang vận hành bên trong cơ thể là bước đầu tiên để người phụ nữ chủ động hơn trong những lựa chọn tương lai."_
+**Key Message của chiến dịch**:
+
+_"Hiểu những gì đang vận hành bên trong cơ thể là bước đầu tiên để người phụ nữ chủ động hơn trong những lựa chọn tương lai."_
 
 **Thông điệp hỗ trợ tại sự kiện:**
 
-1. Bạn chăm chút cho làn da, vóc dáng mỗi ngày — hãy dành sự quan tâm ấy cho cả sức khỏe buồng trứng của mình.
+1. Bạn chăm chút cho làn da, vóc dáng mỗi ngày, hãy dành sự quan tâm ấy cho cả sức khỏe buồng trứng của mình.
 2. Hiểu để làm chủ và an tâm: biết sớm giúp bạn có thêm lựa chọn và sự tự tin. Sự kiện mang đến cho bạn thông tin và quyền chủ động.
-3. Số lượng và chất lượng trứng thay đổi dần theo thời gian. Chủ động kiểm tra giúp bạn nắm rõ tình trạng của mình ngay hôm nay.
-4. AMH là chỉ số giúp ước lượng dự trữ buồng trứng. Biết con số của mình giúp bạn lên kế hoạch chủ động và tự tin hơn cho tương lai.
-5. Hiểu sớm cho bạn thêm thời gian: bạn có thể chỉ cần biết và giữ quyền chọn cho sau này, kể cả lựa chọn trữ đông trứng.
-6. Chủ động kiểm tra hôm nay giúp bạn quyết định dựa trên thông tin của chính mình, theo nhịp sống và mong muốn riêng của bạn.
+3. Số lượng và chất lượng trứng thay đổi dần theo thời gian. Chủ động hiểu giúp bạn nắm rõ tình trạng của mình ngay hôm nay.
+4. Hiểu sớm cho bạn thêm thời gian: bạn có thể chỉ cần biết và giữ quyền chọn cho sau này.
+5. Chủ động hôm nay giúp bạn theo nhịp sống và mong muốn riêng của bạn.
 
 ## **Tổng quan:**
 
@@ -52,7 +53,7 @@ Do đó, mục tiêu sáng tạo trong thiết kế nội dung là hướng dẫ
 | Giai đoạn                 | Mục tiêu sáng tạo                                                                                                                                                         |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Nhận thức**             | Giúp đối tượng mục tiêu và công chúng nói chung nhận ra rằng sức khỏe sinh sản là vấn đề cần được quan tâm từ khi còn trẻ                                                 |
-| **Giáo dục**              | Hãy cho nhóm đối tượng mục tiêu là phụ nữ thấy những câu chuyện có liên quan đến họ.Giải thích về AMH, trữ đông trứng và bảo tồn khả năng sinh sản bằng ngôn ngữ dễ hiểu. |
+| **Giáo dục**              | Hãy cho nhóm đối tượng mục tiêu là phụ nữ thấy những câu chuyện có liên quan đến họ.Giải thích về AMH, trữ đông trứng và bảo tồn khả năng sinh sản bằng ngôn ngữ dễ hiểu. |
 | **Lời kêu gọi hành động** | Khuyến khích người xem tìm hiểu thêm; nhóm đối tượng mục tiêu là phụ nữ sẽ tham gia tư vấn và khám sức khỏe sinh sản. Từ đó, họ có thể chia sẻ câu chuyện của mình.       |
 
 ### **Vai trò trong chiến dịch**
@@ -94,8 +95,7 @@ Chuyển từ biết sang có ý định hành động: dẫn khách tới bư�
 Không gian triển lãm được thiết kế như một Nhà Máy Trữ Trứng thu nhỏ, mô phỏng chính buồng trứng, nơi cơ thể lặng lẽ dự trữ và vận hành nguồn tài nguyên sinh sản. Khách đi qua từng khu chức năng của nhà máy, mỗi khu giải mã một thước đo thật về khả năng sinh sản:
 
 - (1) **Hành Lang 6 Tranh**
-- (2) **Trạm Dự Trữ \- Khu đo số lượng trứng (AMH)**
-- (3) **Trạm Kiểm Định \- Khu đo chất lượng trứng (theo tuổi)**
+- (2) **Trạm Kiểm Định \- Khu đo chất lượng trứng (theo tuổi)**
 - (4) **Trạm Tiềm Năng \- Kho Lưu Trữ Tiềm Năng Sinh Học (trữ đông trứng)**
 
 **Agenda:**
@@ -122,7 +122,7 @@ Không gian triển lãm được thiết kế như một Nhà Máy Trữ Trứn
 
 ### **Hành trình khách tham gia:**
 
-**Check-in \-\> Hành Lang 6 Tranh \-\> Trạm Dự Trữ \- Khu đo số lượng trứng (AMH)** \-\> **Trạm Kiểm Định \- Khu đo chất lượng trứng (theo tuổi) \-\>Trạm Gửi Vào Tương Lai \- Kho Lưu Trữ Tiềm Năng Sinh Học (trữ đông trứng) \-\> Talk Show \-\> Checkout**
+**Check-in \-\> Hành Lang 6 Tranh \-\>** **Trạm Kiểm Định \- Khu đo chất lượng trứng (theo tuổi) \-\>Trạm Gửi Vào Tương Lai \- Kho Lưu Trữ Tiềm Năng Sinh Học (trữ đông trứng) \-\> Talk Show \-\> Quay lại bàn Check in và Checkout nhận quà cuối.**
 
 ### **Hành Lang 6 Tranh** (từ 10 tập comic)
 
@@ -138,31 +138,33 @@ Không gian triển lãm được thiết kế như một Nhà Máy Trữ Trứn
 
 Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, trắng nền, nâu đậm \#5f2100 cho chữ. Logo bubble \+ font tiêu đề BUBLIS, body UTM AVO.
 
-![][image1]![][image2]![][image3]
+![][image1]![][image2]
 
-### **Vật phẩm xuyên suốt: Vé tham quan nhà máy (đạo cụ nối 3 trạm):** Trong thế giới Nhà Máy Trữ Trứng, khách là người tham quan vào nhà máy trữ trứng. Tấm thẻ là vé của người tham quan, đặt khách vào vai chủ động tìm hiểu. Thẻ cũng là vật nối 3 trạm thành một hành trình liền mạch và là kỷ vật khách mang về.
+**Logo dự án:**  
+![][image3]
+
+### **Vật phẩm xuyên suốt: Vé tham quan nhà máy:** Trong thế giới Nhà Máy Trữ Trứng, khách là người tham quan vào nhà máy trữ trứng. Tấm thẻ là vé của người tham quan, đặt khách vào vai chủ động tham quan chính bên trong nhà máy như chính bên trong cơ thể của họ. Thẻ cũng là vật đánh dấu khách đã có mặt trong nhà máy và tham gia các trò chơi nhỏ tại trạm và là kỷ vật khách mang về.
 
 | Hạng mục      | Chi tiết                                                                                                       |
 | ------------- | -------------------------------------------------------------------------------------------------------------- |
 | Tên & ý nghĩa | Vé tham quan nhà máy, định vị khách là người vận hành nhà máy của chính mình.                                  |
-| Quy cách in   | Thẻ cứng A6 (105×148mm), in 2 mặt, giấy mỹ thuật/ivory 300gsm, cán mờ; cầm tay/bỏ túi (không dây đeo).         |
-| Mặt trước     | Tên Hồ sơ vận hành \+ chân dung 5 nhân vật mini \+ 3 ô tròn dán sticker (mỗi ô 1 trạm).                        |
-| Mặt sau       | Báo cáo tham quan của tôi, 3 ô dán sticker dần qua mỗi trạm.                                                   |
+| Quy cách in   | Vé Tham Quan Nhà Máy (kích thước 9 x 5.4cm như card visit In Offset (In ghép bài)                              |
+| Mặt trước     | Tên “Vé Tham Quan Nhà Máy” \+ chân dung 5 nhân vật mini \+ 2 ô tròn đóng dấu (mỗi ô 1 trạm).                   |
 | Cơ chế        | Mỗi trạm tặng 1 sticker hình trứng để khách dán vào ô tương ứng. Đủ 3 sticker → quầy ra đổi quà (sticker set). |
 
 ### **Hình ảnh tạo từ AI:**
 
 ![][image4]
 
-### **Quầy Check in nhận Vé tham quan nhà máy**
+### **Quầy Check in (nhận Vé tham quan nhà máy) \+ Check out (Nhận quà cuối)**
 
-| Hạng mục            | Chi tiết                                                                                                   |
-| ------------------- | ---------------------------------------------------------------------------------------------------------- |
-| Vị trí              | Lối vào sự kiện.                                                                                           |
-| Backdrop chính      | Cổng nhà máy 2×2,5m (hiflex/PP bồi): hình cổng \+ tên Nhà Máy Trữ trứng \+ tagline “Dưỡng Trứng, Trữ Xuân” |
-| Standee chào mừng   | X-banner 60×160cm: “Chào mừng bạn đến Nhà Máy Trữ Trứng”                                                   |
-| Mã QR               | Theo dõi fanpage & TikTok \+ check-in triển lãm                                                            |
-| Hành động của khách | Nhận Thẻ Vận Hành (cầm tay) \+ vòng tay giấy \-\> quét QR checkin.                                         |
+| Hạng mục            | Chi tiết                                                                                      |
+| ------------------- | --------------------------------------------------------------------------------------------- |
+| Vị trí              | Lối vào sự kiện.                                                                              |
+| Backdrop chính      | Hình nhà máy 2×2,5m (hiflex/PP bồi): Tên Nhà Máy Trữ trứng \+ tagline “Dưỡng Trứng, Trữ Xuân” |
+| Standee chào mừng   | X-banner 60×160cm: “Chào mừng bạn đến Nhà Máy Trữ Trứng”                                      |
+| Mã QR               | Checkin và Checkout đặt tại 1 bàn                                                             |
+| Hành động của khách | Nhận Vé tham quan nhà máy (cầm tay)-\> quét QR check in.                                      |
 
 **Hình tạo bằng AI:**
 
@@ -170,50 +172,15 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 
 ### **Hành Lang 6 Tranh** (từ 10 tập comic)
 
-| Hạng mục             | Chi tiết                                                                                                    |
-| -------------------- | ----------------------------------------------------------------------------------------------------------- |
-| Số lượng & in        | 6 bức, PP bồi formex 60×80cm, mỗi bức kẹp easel chữ A (dễ thuê/mua, di chuyển linh hoạt).                   |
-| Bố trí               | Dọc 1 mảng tường dài, đường thẳng/uốn nhẹ, đánh số 01→06 theo thứ tự.                                       |
-| Nhãn                 | Bảng tên A5 cạnh mỗi bức: số tập \+ tên tập \+ 1 câu mô tả ngắn.                                            |
-| Tương tác (tùy chọn) | QR mỗi bức mở đọc đúng tập comic online.                                                                    |
-| Nội dung             | Bám 6 tập comic: hiểu buồng trứng → AMH & tuổi → trữ trứng → chủ động; mỗi bức 1 thông điệp lớn.            |
-| Vai trò              | Trailer làm quen thế giới & nhân vật; khu tĩnh đi tự do, làm vùng đệm điều tiết dòng khách khi 3 trạm đông. |
+| Hạng mục      | Chi tiết                                                                                                    |
+| ------------- | ----------------------------------------------------------------------------------------------------------- |
+| Số lượng & in | 6 bức, PP bồi formex 60×80cm, mỗi bức kẹp easel chữ A (dễ thuê/mua, di chuyển linh hoạt).                   |
+| Bố trí        | Dọc 1 mảng tường dài, đường thẳng/uốn nhẹ, đánh số 01→06 theo thứ tự.                                       |
+| Nhãn          | Bảng tên A5 cạnh mỗi bức: số tập \+ tên tập \+ 1 câu mô tả ngắn.                                            |
+| Nội dung      | Bám 6 tập comic: hiểu buồng trứng → AMH & tuổi → trữ trứng → chủ động.                                      |
+| Vai trò       | Trailer làm quen thế giới & nhân vật; khu tĩnh đi tự do, làm vùng đệm điều tiết dòng khách khi 2 trạm đông. |
 
-**TRẠM DỰ TRỮ \- Khu đo số lượng trứng (AMH) | Nang & Noãn**
-
-**Ý tưởng:** Kho trứng được trực quan hóa bằng chính hình ảnh những viên trứng \- số lượng giảm dần theo tuổi. Trạm gồm 2 lớp: kho trưng bày \+ quầy xuất kho tương tác.
-
-| Lớp                                    | Hạng mục    | Chi tiết                                                                                                                                                                                                                    |
-| -------------------------------------- | ----------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Lớp 1 \- Kho Dự Trữ** (trò chơi)     | Đạo cụ      | 3 hộp kín có lỗ thò tay, mỗi hộp 1 mốc tuổi 25 / 30 / 35, bên trong là các viên trứng (bóng nhựa hình trứng màu pastel) số lượng giảm dần đầy → vừa → thưa. Nhãn tuổi giấu, chỉ mở khi đối chiếu. Đạo cụ cố định, tái dùng. |
-|                                        | Diễn giải   | NV trạm: trẻ thì kho trứng nhiều nhất, rồi giảm dần theo tuổi \- đây là về số lượng trứng.                                                                                                                                  |
-| **Lớp 2 \- Quầy xuất kho** (tương tác) | Đạo cụ      | Kệ kim loại sơn trắng 1,2×1,8m, xếp đầy Viên Trứng Xuất Kho (bên trong có kẹo \+ tờ giấy thông điệp nhỏ).                                                                                                                   |
-|                                        | Cách chơi   | Mỗi ngăn gắn 1 thẻ lời mời, khách thăm quan được quyền chủ động lựa chọn.                                                                                                                                                   |
-|                                        | Cá nhân hóa | NV dán sticker Nang & Noãn vào ô 1 trên Vé Tham Quan Nhà Máy.                                                                                                                                                               |
-
-**Trò chơi: Chạm Mà Không Thấy**
-
-| Hạng mục  | Chi tiết                                                                                                                                                                                  |
-| --------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Đạo cụ    | 3 hộp kín có lỗ thò tay (không nhìn vào trong), mỗi hộp 1 mốc tuổi 25 / 30 / 35, số trứng bên trong 3 hộp khác nhau, hộp 25 tuổi nhiều trứng nhất, hộp 30 tuổi ít dần và 35 tuổi ít nhất. |
-| Thử thách | Khách thò tay vào 3 hộp trong 30 giây, chỉ bằng cảm giác sờ, trả lời hộp nào nhiều trứng nhất. Không nhìn, không lấy ra.                                                                  |
-| Chốt      | Đáp án đúng số tuổi đúng với số lượng trứng trong hộp ở dưới đáy hộp đối chiếu.                                                                                                           |
-
-**3 lời mời (mỗi câu một tông màu Viên Trứng Xuất Kho):**
-
-| \#  | Lời mời                                                                                          | Thông điệp kèm                                                                                    |
-| --- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------- |
-| 1   | Nhận một viên \- nếu bạn đã từng (dù chỉ một lần) tự hỏi: sức khỏe sinh sản của mình giờ ra sao? | Thấu hiểu cơ thể là cách yêu bản thân trọn vẹn nhất.                                              |
-| 2   | Nhận một viên \- nếu hôm nay là lần đầu bạn thật sự nghĩ về cái kho bên trong mình.              | Chăm sóc sức khỏe sinh sản không chỉ là quyền lợi, mà là trách nhiệm với tương lai của chính bạn. |
-| 3   | Nhận một viên \- nếu bạn tin mình có quyền chủ động, dù chưa cần quyết định gì cả.               | Phụ nữ hiện đại: Sống tự tin, chủ động yêu và bảo vệ chính mình.                                  |
-
-**Nhân sự trạm 1: 2 người**
-
-**Hình ảnh từ AI:**
-
-**![][image6]**
-
-### **TRẠM KIỂM ĐỊNH | Khu đo chất lượng trứng theo tuổi (Kỹ Sư Hocmon, Ông Tắc Tích)**
+### **TRẠM KIỂM ĐỊNH | Khu đo chất lượng trứng theo tuổi (Kỹ Sư Hocmon, Ông Tick Tock)**
 
 **Tổng quan mini game:**
 
@@ -225,7 +192,7 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 | Mặt sau            | In logo và elements dự án (nhà máy \+ logo)                                                                                                         |
 | Viền màu mặt trước | Bộ A (Tuổi): cam đào \#f5a071. Bộ B: hồng \#fd97bd. Bộ C: xanh.                                                                                     |
 
-**Bộ A: 3 thẻ Mốc Tuổi** (dùng chung cho cả 2 phiên bản, số tuổi lớn ở giữa, icon đồng hồ Ông Tắc Tích góc trên):
+**Bộ A: 3 thẻ Mốc Tuổi** (dùng chung cho cả 2 phiên bản, số tuổi lớn ở giữa, icon đồng hồ Ông Tick Tock góc trên):
 
 | Thẻ | Tuổi | Phụ đề                     |
 | --- | ---- | -------------------------- |
@@ -259,11 +226,11 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 
 **\*Nguồn:** ScienceDirect/Franasiak (euploidy theo tuổi mẹ), PMC "Euploid rates among oocyte donors", Extend Fertility (egg quality), VARTA, NCBI StatPearls (Age-Related Fertility Decline), British Fertility Society.\*
 
-**Hình ảnh tạo bằng AI:** ![][image7]
+**Hình ảnh tạo bằng AI:** ![][image6]
 
-**Phần thưởng:** Kẹo trứng khủng long tròn bỏ trong ly nhựa nhỏ, dán nhãn bubble logo Nhà Máy Trữ Trứng \+ dán sticker ô thứ 2 trên Thẻ Vận Hành xem như đã hoàn thành trạm 2\.
+**Phần thưởng:** Kẹo trứng khủng long
 
-**Nhân sự: 2 người**
+**Nhân sự: 1 người**
 
 ### **TRẠM TIỀM NĂNG | Kho Lưu Trữ Tiềm Năng Sinh Học, trữ đông trứng (Chị Éo Sà)**
 
@@ -282,7 +249,7 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 | Vận hành         | Chuẩn bị 5 đến 6 viên trứng xanh luân chuyển liên tục, 1 NV đứng máng vừa hướng dẫn vừa nhặt bóng. Bảng Plinko cố định chắc (kẹp bàn/chân đế nặng) để khách thả thoải mái.                  |
 | Nhân sự          | 2 người                                                                                                                                                                                     |
 
-**4 NGĂN TIỀM NĂNG** (mỗi ngăn 1 thông điệp tích cực về trữ đông trứng; trứng rơi vào ô nào thì khách nhận thông điệp dán được của ô đó):
+**4 NGĂN TIỀM NĂNG** (mỗi ngăn 1 thông điệp tích cực về trữ đông trứng, trứng rơi vào ô nào thì khách nhận thông điệp của ô đó):
 
 | Ngăn | Tên                      | Thông điệp                                                                                                    |
 | ---- | ------------------------ | ------------------------------------------------------------------------------------------------------------- |
@@ -290,5 +257,3 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 | 2    | "Chủ động sớm"           | Bạn đã bắt đầu sớm, đó là một lợi thế dành cho mình.                                                          |
 | 3    | "Cho mình thêm lựa chọn" | Hiểu cơ thể mình, bạn không bị buộc phải quyết định hôm nay; bạn chỉ đang có nhiều lựa chọn hơn cho ngày mai. |
 | 4    | "Sẵn sàng khi tới lúc"   | Chỉ cần khi thời điểm của bạn đến, bạn đã hiểu, đã chuẩn bị, và chọn điều đúng cho mình.                      |
-
-**Hình ảnh tạo từ AI: ![][image8]**

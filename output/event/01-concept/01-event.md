@@ -145,12 +145,12 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 
 ### **Vật phẩm xuyên suốt: Vé tham quan nhà máy:** Trong thế giới Nhà Máy Trữ Trứng, khách là người tham quan vào nhà máy trữ trứng. Tấm thẻ là vé của người tham quan, đặt khách vào vai chủ động tham quan chính bên trong nhà máy như chính bên trong cơ thể của họ. Thẻ cũng là vật đánh dấu khách đã có mặt trong nhà máy và tham gia các trò chơi nhỏ tại trạm và là kỷ vật khách mang về.
 
-| Hạng mục      | Chi tiết                                                                                                       |
-| ------------- | -------------------------------------------------------------------------------------------------------------- |
-| Tên & ý nghĩa | Vé tham quan nhà máy, định vị khách là người vận hành nhà máy của chính mình.                                  |
-| Quy cách in   | Vé Tham Quan Nhà Máy (kích thước 9 x 5.4cm như card visit In Offset (In ghép bài)                              |
-| Mặt trước     | Tên “Vé Tham Quan Nhà Máy” \+ chân dung 5 nhân vật mini \+ 2 ô tròn đóng dấu (mỗi ô 1 trạm).                   |
-| Cơ chế        | Mỗi trạm tặng 1 sticker hình trứng để khách dán vào ô tương ứng. Đủ 3 sticker → quầy ra đổi quà (sticker set). |
+| Hạng mục      | Chi tiết                                                                                                 |
+| ------------- | -------------------------------------------------------------------------------------------------------- |
+| Tên & ý nghĩa | Vé tham quan nhà máy, định vị khách là người vận hành nhà máy của chính mình.                            |
+| Quy cách in   | Vé Tham Quan Nhà Máy (kích thước 9 x 5.4cm như card visit In Offset (In ghép bài)                        |
+| Mặt trước     | Tên “Vé Tham Quan Nhà Máy” \+ chân dung 5 nhân vật mini \+ 2 ô tròn đóng dấu (mỗi ô 1 trạm).             |
+| Cơ chế        | Mỗi trạm sẽ có mục đóng dấu trong vé chứng minh khách đã tham quan qua từng trạm và đổi quà khi checkout |
 
 ### **Hình ảnh tạo từ AI:**
 
@@ -238,16 +238,16 @@ Bảng màu nhận diện: hồng chủ đạo \#fd97bd, cam đào \#f5a071, tr�
 
 **Tổng quan trạm:**
 
-| Hạng mục         | Chi tiết                                                                                                                                                                                    |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Vị trí & ý nghĩa | Đặt ở không gian ngoài nhà máy: bước ra khỏi dây chuyền để đứng ở vị trí người quyết định. Nơi kiến thức biến thành lựa chọn của riêng mình.                                                |
-| Ẩn dụ trò chơi   | Ẩn dụ trực tiếp của trữ trứng: chủ động giữ lại một phần hiện tại và gửi cho tương lai. Dù tương lai phần nào ngoài tầm kiểm soát, điều quan trọng là bạn đã hành động hôm nay.             |
-| Trò chơi chính   | Gửi trứng vào tương lai (máng thả kiểu Plinko).                                                                                                                                             |
-| Mô hình & đạo cụ | Bảng Plinko đứng cao khoảng 1,2 đến 1,5m (khung gỗ/formex, mặt mica trong để nhìn xuyên), cắm so le các chốt cọc gỗ cho bóng nảy ngẫu nhiên. Đèn LED dây xanh viền quanh.                   |
-| Cách chơi        | Khách nhận 1 viên trứng xanh (bóng nhựa 4cm sơn nhũ vàng), thả từ đỉnh bảng, bóng nảy qua các chốt rồi rơi vào 1 ngăn tương lai. NV đọc to thông điệp ngăn đó như lời chúc riêng cho khách. |
-| Quà & sticker 3  | Chơi xong: dán sticker ô 3, khách nhận một thông điệp có thể dán được. Đủ 3 dấu thì ra quầy đổi quà chính (xem xét nhà tài trợ hiện vật). Có set 5 sticker nhân vật.                        |
-| Vận hành         | Chuẩn bị 5 đến 6 viên trứng xanh luân chuyển liên tục, 1 NV đứng máng vừa hướng dẫn vừa nhặt bóng. Bảng Plinko cố định chắc (kẹp bàn/chân đế nặng) để khách thả thoải mái.                  |
-| Nhân sự          | 2 người                                                                                                                                                                                     |
+| Hạng mục              | Chi tiết                                                                                                                                                                                    |
+| --------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Vị trí & ý nghĩa      | Đặt ở không gian ngoài nhà máy: bước ra khỏi dây chuyền để đứng ở vị trí người quyết định. Nơi kiến thức biến thành lựa chọn của riêng mình.                                                |
+| Ẩn dụ trò chơi        | Ẩn dụ trực tiếp của trữ trứng: chủ động giữ lại một phần hiện tại và gửi cho tương lai. Dù tương lai phần nào ngoài tầm kiểm soát, điều quan trọng là bạn đã hành động hôm nay.             |
+| Trò chơi chính        | Gửi trứng vào tương lai (máng thả kiểu Plinko).                                                                                                                                             |
+| Mô hình & đạo cụ      | Bảng Plinko đứng cao khoảng 1,2 đến 1,5m (khung gỗ/formex, mặt mica trong để nhìn xuyên), cắm so le các chốt cọc gỗ cho bóng nảy ngẫu nhiên. Đèn LED dây xanh viền quanh.                   |
+| Cách chơi             | Khách nhận 1 viên trứng xanh (bóng nhựa 4cm sơn nhũ vàng), thả từ đỉnh bảng, bóng nảy qua các chốt rồi rơi vào 1 ngăn tương lai. NV đọc to thông điệp ngăn đó như lời chúc riêng cho khách. |
+| Quà & đóng dấu ô trạm | Chơi xong: khách được nhân viên đóng dấu vào ô trạm Tiềm Năng, khách nhận một thông điệp có thể dán được. Đủ 2 dấu thì ra quầy đổi quà chính. Có set 5 sticker nhân vật.                    |
+| Vận hành              | Chuẩn bị 5 đến 6 viên trứng xanh luân chuyển liên tục, 1 NV đứng máng vừa hướng dẫn vừa nhặt bóng. Bảng Plinko cố định chắc (kẹp bàn/chân đế nặng) để khách thả thoải mái.                  |
+| Nhân sự               | 1 người                                                                                                                                                                                     |
 
 **4 NGĂN TIỀM NĂNG** (mỗi ngăn 1 thông điệp tích cực về trữ đông trứng, trứng rơi vào ô nào thì khách nhận thông điệp của ô đó):
 

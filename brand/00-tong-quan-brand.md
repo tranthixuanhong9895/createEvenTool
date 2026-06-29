@@ -26,5 +26,8 @@ Chiến dịch **truyền thông giáo dục** (KHÔNG quảng cáo y tế, KHÔ
 | [07](07-nhan-dien-thiet-ke.md) Thiết kế | Màu, font, logo, hướng hình ảnh |
 | [08](08-kenh-va-dinh-dang.md) Kênh & Định dạng | Chọn nền tảng, format, phễu |
 | [09](09-muc-tieu-kpi.md) Mục tiêu & KPI | Đặt/đo KPI, ngân sách |
+| [10](10-phan-tich-swot-pestle.md) SWOT & PESTLE | Phân tích chiến lược, lường rủi ro pháp lý/nền tảng |
+| [11](11-doi-thu-dinh-vi-stakeholder.md) Đối thủ & Stakeholder | Research cạnh tranh, định vị khác biệt, bản đồ bên liên quan |
 | [12](12-ke-hoach-comic-series-phong-van-bac-si-.md) Kế hoạch Comic 10 tập | Sản xuất comic + video bác sĩ |
+| [14](14-kien-truc-chien-dich.md) Kiến trúc chiến dịch | 4 hoạt động chính, mô hình event talkshow-centric, tagline/CTA |
 | [13](13-guid-50.md) Mục lục guidebook gốc | Tra cấu trúc tài liệu master |

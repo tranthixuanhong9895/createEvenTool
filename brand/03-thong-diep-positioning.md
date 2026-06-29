@@ -17,7 +17,9 @@
 **Thông điệp hỗ trợ:** (1) Chăm sóc sinh sản không chỉ để làm mẹ mà là hiểu hệ thống bên trong & bảo vệ quyền tự quyết. (2) Không phải thay đổi quan trọng nào cũng thấy bằng mắt thường.
 
 **Slogan:** "Hệ thống bên trong, vận hành cho điều chưa sẵn sàng để đánh mất." *(biến thể: "Không phải mọi thay đổi đều nhìn thấy được, và 'nhà máy bên trong' không phải lúc nào cũng hoạt động.")*
-**Hashtag:** `#NhaMayLuuTru` / `#NhaMayTruTrung` · `#LangNgheCoThe` · `#HieuMinhHonMoiNgay`
+**Tagline:** *"Dưỡng Trứng, Trữ Xuân"* — tinh thần chủ động: hiểu cơ thể không phải để lo, mà để trân trọng hiện tại & chuẩn bị trước khi chưa sẵn sàng "mất" quyền chọn.
+**CTA chủ đạo:** *"Điều giá trị nhất là hiểu rõ những gì mình đang có."*
+**Hashtag:** `#NhaMayLuuTru` / `#NhaMayTruTrung` · `#LangNgheCoThe` · `#HieuMinhHonMoiNgay` · `#Phunu`
 
 ## Định vị — 3 trụ cột
 1. **"Bệnh lý" → "Chăm sóc phòng ngừa chủ động"**: tách trữ trứng khỏi khung điều trị vô sinh; định vị như tự chăm sóc cao cấp (skincare/gym).
